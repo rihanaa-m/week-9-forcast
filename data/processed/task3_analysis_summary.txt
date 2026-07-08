@@ -1,0 +1,42 @@
+
+TASK 3: FORECAST ANALYSIS SUMMARY
+==================================
+
+Forecast Period: 2026-06-30 to 2027-06-16
+Forecast Horizon: 12 months (252 trading days)
+
+FORECAST RESULTS
+----------------
+Start Price: $394.03
+End Price: $392.76
+Total Change: $-1.26 (-0.32%)
+Trend Direction: DOWNWARD
+Average Monthly Change: -0.03%
+Forecast Volatility: $1.74
+
+PATTERN ANALYSIS
+----------------
+First Half Average: $394.79
+Second Half Average: $392.81
+Half-over-Half Change: -0.50%
+
+CONFIDENCE INTERVAL ANALYSIS
+---------------------------
+Average CI Width: $46.64
+CI as % of Price: 11.84%
+CI Width Range: $46.64 - $46.64
+CI Width Change: $0.00
+
+OPPORTUNITIES
+-------------
+• Low volatility forecast ($1.7) suggests stable price movement
+• Relatively narrow confidence intervals (11.8% of price) suggest higher forecast reliability
+
+RISKS
+-----
+• Moderate downward trend expected (-0.3% loss)
+
+RELIABILITY ASSESSMENT
+-----------------------
+Long-term forecasts inherently have higher uncertainty.
+The widening confidence intervals over time reflect this expected behavior.
