@@ -1,0 +1,51 @@
+
+TASK 4: PORTFOLIO OPTIMIZATION SUMMARY
+========================================
+
+EXPECTED RETURNS (ANNUALIZED)
+-----------------------------
+TSLA (Forecast-based): -0.0032 (-0.32%)
+BND (Historical): 0.0200 (2.00%)
+SPY (Historical): 0.1443 (14.43%)
+
+COVARIANCE MATRIX
+----------------
+          TSLA       BND       SPY
+TSLA  0.326926  0.001803  0.049820
+BND   0.001803  0.002823  0.001085
+SPY   0.049820  0.001085  0.031169
+
+MAXIMUM SHARPE RATIO PORTFOLIO
+------------------------------
+Weights:
+  TSLA: 0.0000 (0.00%)
+  BND: 0.5467 (54.67%)
+  SPY: 0.4533 (45.33%)
+
+Expected Annual Return: 0.0763 (7.63%)
+Annual Volatility: 0.0882 (8.82%)
+Sharpe Ratio: 0.8650
+
+MINIMUM VOLATILITY PORTFOLIO
+----------------------------
+Weights:
+  TSLA: 0.0000 (0.00%)
+  BND: 0.9454 (94.54%)
+  SPY: 0.0546 (5.46%)
+
+Expected Annual Return: 0.0267 (2.67%)
+Annual Volatility: 0.0522 (5.22%)
+Sharpe Ratio: 0.5121
+
+RECOMMENDATION
+--------------
+Recommended Portfolio: Maximum Sharpe Ratio Portfolio
+
+Justification:
+The Maximum Sharpe Ratio portfolio offers the best risk-adjusted return.
+With a Sharpe ratio of 0.8650, it provides superior returns per unit of risk.
+This portfolio is suitable for investors seeking to maximize risk-adjusted performance.
+The portfolio allocates:
+- 0.00% to TSLA
+- 54.67% to BND
+- 45.33% to SPY
