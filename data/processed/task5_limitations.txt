@@ -1,0 +1,20 @@
+
+LIMITATIONS OF THIS BACKTEST
+=============================
+1. Single Period Test: This backtest covers only one year (Jan 2025 - Jan 2026), which may not be
+   representative of different market conditions or long-term performance.
+
+2. Static Weights: The strategy used static weights without rebalancing. In practice, portfolio
+   rebalancing could improve performance by maintaining target allocations.
+
+3. No Transaction Costs: The backtest does not account for trading costs, taxes, or slippage,
+   which would reduce actual returns in a real implementation.
+
+4. Model Forecast Uncertainty: The TSLA forecast used in portfolio optimization has inherent
+   uncertainty, as indicated by the confidence intervals from Task 3.
+
+5. Look-ahead Bias: The optimal weights were calculated using the full dataset, which may introduce
+   some look-ahead bias. A more robust approach would use rolling window optimization.
+
+6. Market Regime Dependence: The strategy's performance may be sensitive to specific market regimes
+   (bull vs bear markets) that may not be captured in this single period.
