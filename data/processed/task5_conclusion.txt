@@ -1,0 +1,12 @@
+
+CONCLUSION
+==========
+The model-driven strategy underperformed the benchmark portfolio during the backtesting period.
+The strategy achieved a total return of 12.40% compared to the benchmark's 14.00%,
+representing an underperformance of 1.60%.
+The strategy's Sharpe ratio was 1.3347 compared to the benchmark's 1.1786.
+
+This backtest suggests that the model-driven approach may not have provided significant value
+over the simple passive strategy during this period. However, this is a single-period test
+and the strategy's performance should be evaluated over longer time periods and different
+market conditions before drawing definitive conclusions.
